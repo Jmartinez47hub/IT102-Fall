@@ -8,4 +8,8 @@ for (let i = 0; i < Inventory.length; i++)
 // Shows our Output into the console
     {
     console.log(Inventory[i]);
+<<<<<<< HEAD
     }
+=======
+}
+>>>>>>> 2a5b73f117c7fb98c71c8e52217a0f6297ec96c8
